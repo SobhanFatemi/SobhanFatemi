@@ -4,8 +4,6 @@
 
 Computers and math have been my thing for as long as I can remember. The kind of person who always wanted to know how things work underneath, and spent more time behind a screen than anywhere else. That obsession eventually made me do something most people thought was crazy — finish a surgical technology degree and then walk away from it to write code full time. No regrets.
 
-I care about building things that actually work. Not demos, not half-finished tutorials — real software with real logic behind it.
-
 ---
 
 ## Skills (for now)
